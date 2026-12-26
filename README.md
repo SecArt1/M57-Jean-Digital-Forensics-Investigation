@@ -1,6 +1,8 @@
 # M57-Jean Digital Forensics Investigation
 ## Case Documentation for Graduation Project
 
+> **Status: in progress.** The case structure and evidence details are in place. Most findings, dates and the final report are not filled in yet.
+
 **Investigation Team:** Adham Ahmed, Ahmed Hani, Abdullah Hegazi, Mohamed El-Awady, Hannen Abu Bakr  
 **Course:** Digital Forensics Training  
 **Date Started:** [Date]  
